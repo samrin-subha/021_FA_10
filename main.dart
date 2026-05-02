@@ -23,7 +23,7 @@ class FirstImagePage extends StatelessWidget {
         height: double.infinity,
         decoration: BoxDecoration(
           image: DecorationImage(
-            image: AssetImage("assets/bg.jpg"), // 👈 your image
+            image: AssetImage("assets/bg.jpg"), 
             fit: BoxFit.cover,
           ),
         ),
